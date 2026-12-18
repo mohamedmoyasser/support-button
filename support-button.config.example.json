@@ -1,0 +1,12 @@
+{
+  "WebhookType": "generic",
+  "WebhookUrl": "https://hooks.example.com/services/CHANGE-ME",
+  "TelegramBotToken": "",
+  "TelegramChatId": "",
+  "AttachScreenshot": true,
+  "AllowVoiceNote": true,
+  "MaxRecordSeconds": 60,
+  "LogFile": "",
+  "TeamName": "IT Support",
+  "IncludeIpAddress": true
+}
