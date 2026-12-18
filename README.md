@@ -82,6 +82,38 @@ Attachments: screen-20261218-213005-4f1a.png, voice-20261218-213005-4f1a.wav
 -- IT Support
 ```
 
+## What it prints
+
+`-DryRun` builds the real package and prints exactly what would be sent (real output, nothing was sent):
+
+```
+Config problems: WebhookUrl is empty
+Request id : 20261218-212644-834b
+Folder     : C:\Users\a.smith\AppData\Local\Temp\needsupport-dryrun-20261218-212644
+
+**Support request** 20261218-212644-834b
+
+Computer : PC-042
+User     : contoso\a.smith
+Domain   : contoso
+IP       : 10.0.0.42
+Windows  : Microsoft Windows NT 10.0.22631.0
+Time     : 2026-12-18 21:26
+
+Problem:
+Dry run: this request was not sent.
+
+-- IT Support
+```
+
+`-TestSend` sends one real message and reports the result:
+
+```
+Test message sent (generic).
+```
+
+The send path was exercised end to end against a local HTTP listener: the POST body contained the full message above and the log row was written with status `sent`.
+
 ## Files it writes
 
 | Path | What |
